@@ -1,4 +1,5 @@
 # NotionHub generated free workflow v5
+# enable schedule
 name: 微信读书免费版
 run-name: ${{ github.workflow }}
 
